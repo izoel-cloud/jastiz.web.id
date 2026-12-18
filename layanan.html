@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Layanan &amp; Jadwal Open PO — Jastiz</title>
+  <meta name="description" content="Daftar kategori titipan, jadwal Open PO luar negeri, serta simulasi biaya jasa titip di Jastiz." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-mark">JZ</span>
+        <span>
+          <span class="brand-title">Jastiz</span>
+          <span class="brand-sub">Jastip Luar Negeri Resmi &amp; Terjadwal</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Navigasi Utama">
+        <a href="index.html" class="nav-link">Beranda</a>
+        <a href="tentang.html" class="nav-link">Tentang Kami</a>
+        <a href="layanan.html" class="nav-link active">Layanan</a>
+        <a href="lokasi.html" class="nav-link">Lokasi</a>
+        <a href="berita.html" class="nav-link">Berita</a>
+        <a href="hubungi.html" class="nav-link">Hubungi Kami</a>
+      </nav>
+
+      <div class="nav-cta-wrap">
+        <a href="hubungi.html#buku-tamu" class="btn btn-primary btn-sm">Isi Buku Tamu &rarr;</a>
+        <button class="hamburger" id="hamburgerBtn" aria-label="Buka Menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <span class="pop-pill bg-mint tilt-left">LAYANAN &amp; JADWAL OPEN PO</span>
+        <h1>Kategori Titipan &amp; Jadwal Keberangkatan.</h1>
+        <p class="hero-desc" style="margin-bottom:0;">
+          Pilih kategori barang favorit Anda, pantau jadwal tutup PO per negara, dan hitung estimasi total biaya secara transparan sebelum memesan.
+        </p>
+      </div>
+    </section>
+
+    <!-- KATEGORI TITIPAN -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="pop-pill bg-yellow">KATEGORI BARANG</span>
+          <h2>4 Kategori Utama yang Kami Layani.</h2>
+        </div>
+
+        <div class="grid-4">
+          <article class="paper-card">
+            <div class="paper-card-top">
+              <div class="icon-box bg-pink">01</div>
+            </div>
+            <h3>Fesyen &amp; Sneakers</h3>
+            <p>Jaket Uniqlo, tas desainer, jam tangan, dan sneakers original dari gerai resmi Jepang, Korea, Singapura, &amp; US.</p>
+          </article>
+
+          <article class="paper-card">
+            <div class="paper-card-top">
+              <div class="icon-box bg-mint">02</div>
+            </div>
+            <h3>Skincare &amp; Kosmetik</h3>
+            <p>Serum, sunscreen, parfum, dan produk perawatan kulit autentik dengan proteksi bubble wrap anti-bocor.</p>
+          </article>
+
+          <article class="paper-card">
+            <div class="paper-card-top">
+              <div class="icon-box bg-blue">03</div>
+            </div>
+            <h3>Mainan &amp; Koleksi</h3>
+            <p>Action figure, Gundam, kartu koleksi, album K-Pop, serta merchandise edisi terbatas Pokémon &amp; Sanrio.</p>
+          </article>
+
+          <article class="paper-card">
+            <div class="paper-card-top">
+              <div class="icon-box bg-violet">04</div>
+            </div>
+            <h3>Makanan &amp; Snack</h3>
+            <p>Cokelat artisan Eropa, matcha Uji Kyoto, Tokyo Banana, hingga camilan viral kemasan pabrik tersegel.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- JADWAL OPEN PO -->
+    <section class="section" style="padding-top:0;">
+      <div class="container">
+        <div class="section-head">
+          <span class="pop-pill bg-blue">JADWAL PO AKTIF</span>
+          <h2>Daftar Jadwal Open PO Batch #18.</h2>
+        </div>
+
+        <div class="filter-bar" role="group" aria-label="Filter Negara">
+          <button type="button" class="filter-btn active" data-po-filter="all">Semua Negara</button>
+          <button type="button" class="filter-btn" data-po-filter="jepang">Jepang</button>
+          <button type="button" class="filter-btn" data-po-filter="korea">Korea Selatan</button>
+          <button type="button" class="filter-btn" data-po-filter="singapura">Singapura</button>
+          <button type="button" class="filter-btn" data-po-filter="eropa-us">AS &amp; Eropa</button>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Negara Tujuan</th>
+                <th>Fokus Kategori</th>
+                <th>Tanggal Tutup PO</th>
+                <th>Estimasi Tiba di Indonesia</th>
+                <th>Status</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr data-po-region="jepang">
+                <td><strong>Jepang (Tokyo &amp; Osaka)</strong></td>
+                <td>Fesyen, Snack, Mainan &amp; Kosmetik</td>
+                <td>24 Desember 2026</td>
+                <td>30 Desember 2026</td>
+                <td><span class="status-tag bg-mint">Open</span></td>
+              </tr>
+              <tr data-po-region="korea">
+                <td><strong>Korea Selatan (Seoul)</strong></td>
+                <td>Skincare Olive Young &amp; K-Pop Merch</td>
+                <td>21 Desember 2026</td>
+                <td>28 Desember 2026</td>
+                <td><span class="status-tag bg-yellow">Closing Soon</span></td>
+              </tr>
+              <tr data-po-region="singapura">
+                <td><strong>Singapura (Orchard)</strong></td>
+                <td>Tas, Parfum &amp; Elektronik Kecil</td>
+                <td>29 Desember 2026</td>
+                <td>03 Januari 2027</td>
+                <td><span class="status-tag bg-mint">Open</span></td>
+              </tr>
+              <tr data-po-region="eropa-us">
+                <td><strong>Amerika Serikat (New York)</strong></td>
+                <td>Sneakers, Vitamin &amp; Koleksi Hobi</td>
+                <td>23 Desember 2026</td>
+                <td>05 Januari 2027</td>
+                <td><span class="status-tag bg-yellow">Closing Soon</span></td>
+              </tr>
+              <tr data-po-region="eropa-us">
+                <td><strong>Eropa (Paris &amp; London)</strong></td>
+                <td>Parfum Niche, Cokelat &amp; Butik</td>
+                <td>31 Desember 2026</td>
+                <td>12 Januari 2027</td>
+                <td><span class="status-tag bg-mint">Open</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- SIMULASI RINCIAN BIAYA -->
+    <section class="section" style="padding-top:0;">
+      <div class="container grid-2">
+        <div class="panel-card">
+          <span class="pop-pill bg-yellow" style="margin-bottom:1rem;">SKEMA PERHITUNGAN</span>
+          <h2 class="font-display" style="font-size:1.55rem; margin:0 0 0.85rem;">Rincian Biaya Transparan</h2>
+          <p class="text-muted">
+            Total pembayaran jastip dihitung dengan rumus sederhana:
+          </p>
+          <div class="pop-box bg-panel2" style="padding:1rem; border-radius:14px; margin-bottom:1rem;">
+            <strong class="font-display" style="color:#F5FF3D;">Harga Barang + Fee Jastip + Ongkir Domestik</strong>
+          </div>
+          <ul class="text-muted" style="padding-left:1.2rem; margin:0;">
+            <li><strong>Harga Barang:</strong> Mengikuti harga resmi di toko negara tujuan (dikonversi kurs real-time).</li>
+            <li><strong>Fee Jastip:</strong> Mulai dari 10%–15% (minimal Rp 35.000 per item ringan).</li>
+            <li><strong>Ongkir Domestik:</strong> Tarif JNE / J&amp;T / Paxel dari Hub Jakarta atau Surabaya ke alamat Anda.</li>
+          </ul>
+        </div>
+
+        <form class="panel-card" id="costSimForm">
+          <span class="pop-pill bg-pink" style="margin-bottom:1rem;">SIMULASI CEPAT</span>
+          <h2 class="font-display" style="font-size:1.45rem; margin:0 0 1rem;">Hitung Estimasi Biaya Titipan</h2>
+
+          <div class="form-group">
+            <label for="simPrice" class="form-label">Perkiraan Harga Barang (IDR)</label>
+            <input type="number" id="simPrice" class="form-control" value="750000" min="0" step="10000" />
+          </div>
+
+          <div class="grid-2" style="gap:0.9rem;">
+            <div class="form-group">
+              <label for="simFeeRate" class="form-label">Fee Jastip (%)</label>
+              <input type="number" id="simFeeRate" class="form-control" value="12" min="5" max="30" />
+            </div>
+            <div class="form-group">
+              <label for="simShipping" class="form-label">Ongkir Domestik (IDR)</label>
+              <input type="number" id="simShipping" class="form-control" value="25000" min="0" step="5000" />
+            </div>
+          </div>
+
+          <div class="pop-box bg-blue" style="padding:1rem; border-radius:16px; margin-top:0.5rem;">
+            <div style="font-size:0.8rem; font-weight:700; text-transform:uppercase;">Estimasi Total Tagihan</div>
+            <div id="simTotalOut" class="font-display" style="font-size:1.8rem; color:#F5FF3D;">Rp 865.000</div>
+            <div id="simBreakdownOut" style="font-size:0.82rem; opacity:0.9;"></div>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <span class="font-display" style="font-size:1.1rem;">JASTIZ</span>
+        <span class="text-muted" style="margin-left:0.6rem; font-size:0.85rem;">&copy; 2026 Jasa Titip Luar Negeri</span>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">Beranda</a>
+        <a href="tentang.html">Tentang Kami</a>
+        <a href="layanan.html">Layanan</a>
+        <a href="lokasi.html">Lokasi</a>
+        <a href="berita.html">Berita</a>
+        <a href="hubungi.html">Hubungi Kami</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/script.js"></script>
+</body>
+</html>

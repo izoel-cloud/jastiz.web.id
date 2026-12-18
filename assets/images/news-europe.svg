@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" fill="none">
+  <rect width="640" height="360" fill="#16161F"/>
+  <circle cx="180" cy="110" r="110" fill="#A64BFF" fill-opacity="0.25"/>
+  <circle cx="480" cy="240" r="100" fill="#2F6BFF" fill-opacity="0.25"/>
+  <!-- Globe -->
+  <circle cx="320" cy="195" r="95" fill="#2F6BFF" stroke="#000" stroke-width="6"/>
+  <ellipse cx="320" cy="195" rx="45" ry="95" stroke="#000" stroke-width="5" fill="none"/>
+  <line x1="225" y1="195" x2="415" y2="195" stroke="#000" stroke-width="5"/>
+  <line x1="242" y1="145" x2="398" y2="145" stroke="#000" stroke-width="4"/>
+  <line x1="242" y1="245" x2="398" y2="245" stroke="#000" stroke-width="4"/>
+  <!-- Airplane / Express Pill -->
+  <rect x="44" y="42" width="220" height="44" rx="22" fill="#A64BFF" stroke="#000" stroke-width="5"/>
+  <text x="154" y="70" text-anchor="middle" font-family="Arial Black, sans-serif" font-size="16" fill="#FFF">US &amp; EUROPE EXPRESS</text>
+  <rect x="405" y="252" width="175" height="48" rx="24" fill="#F5FF3D" stroke="#000" stroke-width="5"/>
+  <text x="492" y="282" text-anchor="middle" font-family="Arial Black, sans-serif" font-size="16" fill="#0C0C12">10-14 HARI TIBA</text>
+</svg>

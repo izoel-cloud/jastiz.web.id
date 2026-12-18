@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" fill="none">
+  <rect width="640" height="360" fill="#16161F"/>
+  <circle cx="150" cy="90" r="100" fill="#3DFFBA" fill-opacity="0.22"/>
+  <circle cx="500" cy="270" r="110" fill="#A64BFF" fill-opacity="0.26"/>
+  <!-- Skincare Bottle -->
+  <rect x="175" y="120" width="110" height="175" rx="20" fill="#FF3D9A" stroke="#000" stroke-width="6"/>
+  <rect x="202" y="75" width="56" height="45" rx="8" fill="#F5FF3D" stroke="#000" stroke-width="6"/>
+  <rect x="198" y="165" width="64" height="72" rx="10" fill="#F6F3EA" stroke="#000" stroke-width="4"/>
+  <!-- Gadget / Box -->
+  <rect x="335" y="105" width="150" height="190" rx="22" fill="#2F6BFF" stroke="#000" stroke-width="6"/>
+  <rect x="360" y="135" width="100" height="80" rx="12" fill="#3DFFBA" stroke="#000" stroke-width="5"/>
+  <circle cx="410" cy="252" r="18" fill="#F5FF3D" stroke="#000" stroke-width="5"/>
+  <!-- Pill -->
+  <rect x="44" y="42" width="215" height="44" rx="22" fill="#3DFFBA" stroke="#000" stroke-width="5"/>
+  <text x="151" y="70" text-anchor="middle" font-family="Arial Black, sans-serif" font-size="16" fill="#0C0C12">SAFE PACKING GUIDE</text>
+</svg>

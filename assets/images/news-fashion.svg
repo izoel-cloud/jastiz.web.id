@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" fill="none">
+  <rect width="640" height="360" fill="#16161F"/>
+  <circle cx="490" cy="100" r="110" fill="#F5FF3D" fill-opacity="0.2"/>
+  <circle cx="150" cy="250" r="105" fill="#FF3D9A" fill-opacity="0.22"/>
+  <!-- Shopping Bag -->
+  <path d="M190 135 H450 L475 305 H165 Z" fill="#F5FF3D" stroke="#000" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M255 135 C255 82, 385 82, 385 135" stroke="#FF3D9A" stroke-width="12" stroke-linecap="round"/>
+  <path d="M255 135 C255 82, 385 82, 385 135" stroke="#000" stroke-width="4" stroke-linecap="round"/>
+  <!-- Discount Tag -->
+  <rect x="240" y="185" width="160" height="68" rx="16" fill="#A64BFF" stroke="#000" stroke-width="5"/>
+  <text x="320" y="229" text-anchor="middle" font-family="Arial Black, sans-serif" font-size="26" fill="#FFF">-20% FEE</text>
+  <!-- Top Badge -->
+  <rect x="44" y="42" width="196" height="44" rx="22" fill="#FF3D9A" stroke="#000" stroke-width="5"/>
+  <text x="142" y="70" text-anchor="middle" font-family="Arial Black, sans-serif" font-size="16" fill="#0C0C12">PROMO AKHIR TAHUN</text>
+</svg>

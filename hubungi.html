@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hubungi Kami &amp; Buku Tamu — Jastiz</title>
+  <meta name="description" content="Kontak resmi Jastiz dan formulir Buku Tamu (Nama, Email, No. Telepon) untuk konsultasi jasa titip luar negeri." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-mark">JZ</span>
+        <span>
+          <span class="brand-title">Jastiz</span>
+          <span class="brand-sub">Jastip Luar Negeri Resmi &amp; Terjadwal</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Navigasi Utama">
+        <a href="index.html" class="nav-link">Beranda</a>
+        <a href="tentang.html" class="nav-link">Tentang Kami</a>
+        <a href="layanan.html" class="nav-link">Layanan</a>
+        <a href="lokasi.html" class="nav-link">Lokasi</a>
+        <a href="berita.html" class="nav-link">Berita</a>
+        <a href="hubungi.html" class="nav-link active">Hubungi Kami</a>
+      </nav>
+
+      <div class="nav-cta-wrap">
+        <a href="hubungi.html#buku-tamu" class="btn btn-primary btn-sm">Isi Buku Tamu &rarr;</a>
+        <button class="hamburger" id="hamburgerBtn" aria-label="Buka Menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <span class="pop-pill bg-pink tilt-left">HUBUNGI KAMI &amp; BUKU TAMU</span>
+        <h1>Tinggalkan Jejak di Buku Tamu Kami.</h1>
+        <p class="hero-desc" style="margin-bottom:0;">
+          Butuh estimasi biaya titipan atau ingin menerima kabar jadwal Open PO terbaru? Hubungi kontak resmi kami atau isi formulir Buku Tamu di bawah ini.
+        </p>
+      </div>
+    </section>
+
+    <section class="section" id="buku-tamu">
+      <div class="container grid-2" style="align-items:start;">
+        <!-- FORM BUKU TAMU -->
+        <div class="panel-card">
+          <span class="pop-pill bg-yellow" style="margin-bottom:1rem;">FORMULIR BUKU TAMU</span>
+          <h2 class="font-display" style="font-size:1.6rem; margin:0 0 0.5rem;">Buku Tamu Pengunjung</h2>
+          <p class="text-muted" style="margin-top:0; margin-bottom:1.25rem;">
+            Kolom bertanda <strong>*</strong> wajib diisi dengan format yang benar.
+          </p>
+
+          <div id="guestbookAlert" class="alert-box" role="alert"></div>
+
+          <form id="guestbookForm" novalidate>
+            <div class="form-group">
+              <label for="guestName" class="form-label">Nama Lengkap *</label>
+              <input
+                type="text"
+                id="guestName"
+                name="nama"
+                class="form-control"
+                placeholder="Contoh: Nadia Kusuma"
+                required
+                minlength="3"
+              />
+              <span id="errName" class="field-error"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="guestEmail" class="form-label">Alamat Email *</label>
+              <input
+                type="email"
+                id="guestEmail"
+                name="email"
+                class="form-control"
+                placeholder="Contoh: nadia@email.com"
+                required
+              />
+              <span id="errEmail" class="field-error"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="guestPhone" class="form-label">No. Telepon / WhatsApp *</label>
+              <input
+                type="tel"
+                id="guestPhone"
+                name="no_telp"
+                class="form-control"
+                placeholder="Contoh: 081234567890"
+                required
+              />
+              <span id="errPhone" class="field-error"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="guestNote" class="form-label">Pesan / Catatan Singkat (Opsional)</label>
+              <textarea
+                id="guestNote"
+                name="catatan"
+                rows="3"
+                class="form-control"
+                placeholder="Tulis negara tujuan atau barang yang ingin dititipkan..."
+              ></textarea>
+            </div>
+
+            <button type="submit" id="guestSubmitBtn" class="btn btn-pink" style="width:100%;">
+              Kirim Buku Tamu &rarr;
+            </button>
+          </form>
+        </div>
+
+        <!-- KONTAK & DAFTAR BUKU TAMU -->
+        <div style="display:grid; gap:1.5rem;">
+          <article class="paper-card">
+            <span class="pop-pill bg-blue" style="color:#fff;">KONTAK BISNIS RESMI</span>
+            <h3>Layanan Pelanggan Jastiz</h3>
+            <p><strong>Email Resmi:</strong> halo@jastiz.id</p>
+            <p><strong>WhatsApp Bisnis:</strong> +62 811-2233-4455</p>
+            <p><strong>Jam Layanan:</strong> Senin – Sabtu, 09.00 – 20.00 WIB</p>
+            <div style="display:flex; flex-wrap:wrap; gap:0.6rem; margin-top:0.4rem;">
+              <span class="pop-pill bg-yellow">Instagram: @jastiz.id</span>
+              <span class="pop-pill bg-mint">TikTok: @jastiz</span>
+            </div>
+          </article>
+
+          <article class="panel-card">
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:0.75rem; margin-bottom:1rem;">
+              <h3 class="font-display" style="margin:0; font-size:1.15rem;">Daftar Buku Tamu Terbaru</h3>
+              <span id="guestbookCount" class="pop-pill bg-mint">0 Tamu</span>
+            </div>
+            <div id="guestbookList" class="feed-list"></div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <span class="font-display" style="font-size:1.1rem;">JASTIZ</span>
+        <span class="text-muted" style="margin-left:0.6rem; font-size:0.85rem;">&copy; 2026 Jasa Titip Luar Negeri</span>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">Beranda</a>
+        <a href="tentang.html">Tentang Kami</a>
+        <a href="layanan.html">Layanan</a>
+        <a href="lokasi.html">Lokasi</a>
+        <a href="berita.html">Berita</a>
+        <a href="hubungi.html">Hubungi Kami</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/script.js"></script>
+</body>
+</html>
